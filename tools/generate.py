@@ -5,7 +5,11 @@ Usage:
   tools/generate.py snow                 one scene
   tools/generate.py snow fog rain        several scenes
   tools/generate.py --all                every scene in prompts.json
-  tools/generate.py --watermark-only X   re-stamp images/X.jpg from raw/X.jpg
+  tools/generate.py --from-raw X         rebuild images/X.jpg from raw/X.jpg
+  add --watermark to any of the above to stamp the Get Happy logo
+
+Published images carry no logo by default: images/<scene>.jpg is the raw
+render, byte for byte.
 
 The fal key is read from the login keychain (account fal.ai-api-key, the
 item Wallz created) and is never printed. Each image costs $0.06.
@@ -14,7 +18,7 @@ Raw, unstamped results are kept in raw/<scene>.jpg (git-ignored) so the
 logo can be re-applied without regenerating. Run tools/build_manifest.py
 afterwards to refresh thumbs/ and manifest.json.
 """
-import json, os, subprocess, sys, time, urllib.request, urllib.error
+import json, os, shutil, subprocess, sys, time, urllib.request, urllib.error
 from PIL import Image, ImageFilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -142,7 +146,8 @@ def main(argv):
     scenes = prompts["scenes"]
     suffix = prompts["suffix"]
 
-    watermark_only = "--watermark-only" in argv
+    watermark_only = "--from-raw" in argv or "--watermark-only" in argv
+    stamp = "--watermark" in argv
     args = [a for a in argv if not a.startswith("--")]
     wanted = list(scenes) if "--all" in argv else args
     if not wanted:
@@ -164,8 +169,12 @@ def main(argv):
             with open(raw_path, "wb") as f:
                 f.write(data)
             print(f"{scene}: raw {w}x{h}, {len(data) // 1024} KB", flush=True)
-        watermark(raw_path, out_path)
-        print(f"{scene}: stamped -> images/{scene}.jpg ({os.path.getsize(out_path) // 1024} KB)", flush=True)
+        if stamp:
+            watermark(raw_path, out_path)
+        else:
+            shutil.copyfile(raw_path, out_path)
+        label = "stamped" if stamp else "copied"
+        print(f"{scene}: {label} -> images/{scene}.jpg ({os.path.getsize(out_path) // 1024} KB)", flush=True)
 
 
 if __name__ == "__main__":

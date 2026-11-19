@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-10-19T22:17:37Z",
+  "generated": "2026-11-19T23:35:44Z",
   "baseURL": "https://dsreinhart.github.io/serene-screens-wallpapers/",
   "wallpapers": [
     {
@@ -10,7 +10,7 @@
       "thumbnail": "thumbs/snow.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1233454,
+      "bytes": 1990016,
       "placeholder": false
     },
     {
@@ -30,7 +30,7 @@
       "thumbnail": "thumbs/blusterySnow.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1111590,
+      "bytes": 1628903,
       "placeholder": false
     },
     {
@@ -40,7 +40,7 @@
       "thumbnail": "thumbs/rain.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1017864,
+      "bytes": 1543079,
       "placeholder": false
     },
     {
@@ -50,7 +50,7 @@
       "thumbnail": "thumbs/heavyRain.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 457496,
+      "bytes": 755134,
       "placeholder": false
     },
     {
@@ -60,7 +60,7 @@
       "thumbnail": "thumbs/stormy.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 462121,
+      "bytes": 797691,
       "placeholder": false
     },
     {
@@ -70,7 +70,7 @@
       "thumbnail": "thumbs/fog.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 557168,
+      "bytes": 827648,
       "placeholder": false
     },
     {
@@ -80,7 +80,7 @@
       "thumbnail": "thumbs/leaves.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1790261,
+      "bytes": 3050445,
       "placeholder": false
     },
     {
@@ -90,7 +90,7 @@
       "thumbnail": "thumbs/cherryBlossoms.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1415517,
+      "bytes": 2225680,
       "placeholder": false
     },
     {
@@ -100,7 +100,7 @@
       "thumbnail": "thumbs/fireflies.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 370006,
+      "bytes": 710488,
       "placeholder": false
     },
     {
@@ -110,7 +110,7 @@
       "thumbnail": "thumbs/dandelionSeeds.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 763016,
+      "bytes": 1335399,
       "placeholder": false
     },
     {
@@ -120,7 +120,7 @@
       "thumbnail": "thumbs/butterflies.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1254941,
+      "bytes": 2084722,
       "placeholder": false
     },
     {
@@ -130,7 +130,7 @@
       "thumbnail": "thumbs/insects.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 649284,
+      "bytes": 1164841,
       "placeholder": false
     },
     {
@@ -140,7 +140,7 @@
       "thumbnail": "thumbs/soapBubbles.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1380949,
+      "bytes": 2278528,
       "placeholder": false
     },
     {
@@ -150,7 +150,7 @@
       "thumbnail": "thumbs/embers.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 312806,
+      "bytes": 628112,
       "placeholder": false
     },
     {
@@ -160,7 +160,7 @@
       "thumbnail": "thumbs/birds.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 441590,
+      "bytes": 749695,
       "placeholder": false
     },
     {
@@ -170,7 +170,7 @@
       "thumbnail": "thumbs/christmasLights.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 896956,
+      "bytes": 1458520,
       "placeholder": false
     },
     {
@@ -180,7 +180,7 @@
       "thumbnail": "thumbs/christmasLights2.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1034715,
+      "bytes": 1700069,
       "placeholder": false
     },
     {
@@ -190,7 +190,7 @@
       "thumbnail": "thumbs/christmasTree.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 355933,
+      "bytes": 666967,
       "placeholder": false
     },
     {
@@ -200,7 +200,7 @@
       "thumbnail": "thumbs/christmasEve.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 519827,
+      "bytes": 929120,
       "placeholder": false
     },
     {
@@ -210,7 +210,7 @@
       "thumbnail": "thumbs/stringLights.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 881044,
+      "bytes": 1455141,
       "placeholder": false
     },
     {
@@ -220,7 +220,7 @@
       "thumbnail": "thumbs/chineseLanterns.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 884309,
+      "bytes": 1553605,
       "placeholder": false
     },
     {
@@ -230,7 +230,7 @@
       "thumbnail": "thumbs/skyLanterns.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 668447,
+      "bytes": 1136196,
       "placeholder": false
     },
     {
@@ -240,7 +240,7 @@
       "thumbnail": "thumbs/starryNight.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 321130,
+      "bytes": 567074,
       "placeholder": false
     },
     {
@@ -250,7 +250,7 @@
       "thumbnail": "thumbs/sunRays.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1099920,
+      "bytes": 1629183,
       "placeholder": false
     },
     {
@@ -260,7 +260,7 @@
       "thumbnail": "thumbs/aurora.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 638264,
+      "bytes": 1051719,
       "placeholder": false
     },
     {
@@ -270,7 +270,7 @@
       "thumbnail": "thumbs/shootingStars.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 367704,
+      "bytes": 639818,
       "placeholder": false
     },
     {
@@ -280,7 +280,7 @@
       "thumbnail": "thumbs/confetti.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 622545,
+      "bytes": 1069337,
       "placeholder": false
     },
     {
@@ -290,7 +290,7 @@
       "thumbnail": "thumbs/hearts.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 603606,
+      "bytes": 1001295,
       "placeholder": false
     },
     {
@@ -300,7 +300,7 @@
       "thumbnail": "thumbs/batsAndGhosts.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 719440,
+      "bytes": 1191598,
       "placeholder": false
     },
     {
@@ -310,7 +310,7 @@
       "thumbnail": "thumbs/fireworks.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 374888,
+      "bytes": 705810,
       "placeholder": false
     },
     {
@@ -320,7 +320,7 @@
       "thumbnail": "thumbs/balloons.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 777249,
+      "bytes": 1278244,
       "placeholder": false
     },
     {
@@ -330,7 +330,7 @@
       "thumbnail": "thumbs/musicNotes.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 280145,
+      "bytes": 544960,
       "placeholder": false
     },
     {
@@ -340,7 +340,7 @@
       "thumbnail": "thumbs/shamrocks.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 858430,
+      "bytes": 1303478,
       "placeholder": false
     },
     {
@@ -350,7 +350,7 @@
       "thumbnail": "thumbs/easterEggs.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 532066,
+      "bytes": 951739,
       "placeholder": false
     },
     {
@@ -360,7 +360,7 @@
       "thumbnail": "thumbs/paperPlanes.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 558130,
+      "bytes": 906319,
       "placeholder": false
     },
     {
@@ -370,7 +370,7 @@
       "thumbnail": "thumbs/umbrellas.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1459939,
+      "bytes": 2069663,
       "placeholder": false
     },
     {
@@ -380,7 +380,7 @@
       "thumbnail": "thumbs/beachBalls.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1188659,
+      "bytes": 1928319,
       "placeholder": false
     },
     {
@@ -390,7 +390,7 @@
       "thumbnail": "thumbs/lunarNewYear.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1079331,
+      "bytes": 1730025,
       "placeholder": false
     },
     {
@@ -400,7 +400,7 @@
       "thumbnail": "thumbs/champagne.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 635820,
+      "bytes": 1117625,
       "placeholder": false
     },
     {
@@ -410,7 +410,7 @@
       "thumbnail": "thumbs/jellyfish.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 237608,
+      "bytes": 523488,
       "placeholder": false
     },
     {
@@ -420,7 +420,7 @@
       "thumbnail": "thumbs/schoolingFish.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1082487,
+      "bytes": 1769248,
       "placeholder": false
     },
     {
@@ -430,7 +430,7 @@
       "thumbnail": "thumbs/plankton.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 597368,
+      "bytes": 962366,
       "placeholder": false
     },
     {
@@ -440,7 +440,7 @@
       "thumbnail": "thumbs/kelp.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 572673,
+      "bytes": 1009814,
       "placeholder": false
     },
     {
@@ -450,7 +450,7 @@
       "thumbnail": "thumbs/bubbleStream.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 683835,
+      "bytes": 1156914,
       "placeholder": false
     }
   ]
