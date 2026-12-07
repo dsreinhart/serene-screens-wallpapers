@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07T18:46:10Z",
+  "generated": "2026-12-07T19:40:25Z",
   "baseURL": "https://dsreinhart.github.io/serene-screens-wallpapers/",
   "wallpapers": [
     {
@@ -270,7 +270,7 @@
       "thumbnail": "thumbs/shootingStars.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 639818,
+      "bytes": 559240,
       "placeholder": false
     },
     {
