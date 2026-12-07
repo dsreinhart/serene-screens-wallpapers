@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-19T23:35:44Z",
+  "generated": "2026-12-07T18:43:12Z",
   "baseURL": "https://dsreinhart.github.io/serene-screens-wallpapers/",
   "wallpapers": [
     {
@@ -40,7 +40,7 @@
       "thumbnail": "thumbs/rain.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1543079,
+      "bytes": 2019370,
       "placeholder": false
     },
     {
@@ -90,7 +90,7 @@
       "thumbnail": "thumbs/cherryBlossoms.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 2225680,
+      "bytes": 2229520,
       "placeholder": false
     },
     {
@@ -100,7 +100,7 @@
       "thumbnail": "thumbs/fireflies.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 710488,
+      "bytes": 1001585,
       "placeholder": false
     },
     {
@@ -180,7 +180,7 @@
       "thumbnail": "thumbs/christmasLights2.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1700069,
+      "bytes": 1350648,
       "placeholder": false
     },
     {
@@ -320,7 +320,7 @@
       "thumbnail": "thumbs/balloons.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 1278244,
+      "bytes": 1057307,
       "placeholder": false
     },
     {
@@ -360,7 +360,7 @@
       "thumbnail": "thumbs/paperPlanes.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 906319,
+      "bytes": 812252,
       "placeholder": false
     },
     {
@@ -370,7 +370,7 @@
       "thumbnail": "thumbs/umbrellas.jpg",
       "width": 2752,
       "height": 1536,
-      "bytes": 2069663,
+      "bytes": 1409779,
       "placeholder": false
     },
     {
